@@ -2473,5 +2473,10 @@ public interface Client extends OAuthApi, GameEngine
 	 */
 	String macroExpand(String s);
 
+	/**
+	 * Resolve parameters in a parameterized string, eg. "PlayerName received a drop: Bones&lt;int_0=44&gt; (&lt;int_0:spacer&gt; coins)."
+	 */
+	String resolveParameters(String s);
+
 	void switchJagexAccount(String sessionId, String characterId, String displayName);
 }
